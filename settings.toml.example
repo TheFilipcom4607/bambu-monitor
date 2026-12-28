@@ -1,0 +1,19 @@
+# Copy these into CIRCUITPY/settings.toml next to your Wi-Fi settings.
+# Leave the BAMBU_* values empty to run the demo.
+
+# Printer screen: Settings > Network (IP, access code), Settings > Device (serial)
+BAMBU_IP = ""
+BAMBU_SERIAL = ""
+BAMBU_ACCESS_CODE = ""
+BAMBU_NAME = "X2D"
+
+# Shortest gap between screen updates, in seconds (partial updates do not flash)
+REFRESH_SECONDS = 10
+
+# Idle screens (clock, filament, humidity, temperatures, last print, network, Benchy)
+# rotate every this many seconds while nothing is printing
+IDLE_ROTATE = 60
+
+# Clock: hours from UTC in winter, plus "EU" to follow European summer time
+TZ_OFFSET = 1
+TZ_DST = "EU"
